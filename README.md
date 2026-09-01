@@ -1,23 +1,25 @@
-## Image Classification
+👁️ [Image Classification: Age Verification](./)
+> **Computer Vision System for Automated Age Verification at Checkout**
 
-**Description**: > A Computer Vision solution driven by deep neural networks to predict age ranges from unstructured image data. The project features a strong regulatory compliance and legal risk mitigation focus, engineered to automate age-verification workflows, prevent illegal alcohol sales to minors, and optimize audit operations at points of sale.
+* **Situation:** A supermarket chain aimed to automate age verification at self-checkout registers when purchasing restricted items (alcoholic beverages) to ensure legal compliance.
+* **Task:** Build and evaluate a Computer Vision model capable of estimating customer age from checkout camera feeds.
+* **Action:**
+  * Structured and preprocessed an annotated facial image dataset labeled by age.
+  * Trained and fine-tuned a **Deep Learning** model optimized for visual age regression/classification.
+* **Result:** Deployed a vision model achieving a **Mean Absolute Error (MAE) of 6 years**, reaching a level of accuracy comparable to human estimation and streamlining automated checkout verification workflows.
 
-**AI Engineering Workflow**:
+**🛠️ Tech Stack:** `Python` | `Computer Vision` | `Deep Learning` | `TensorFlow/Keras` | `Convolutional Neural Networks (CNN)`
 
-- **Preprocessing Pipeline**: Implementation of data augmentation tech and image normalization using OpenCV.
+***Versión en Español:***
 
-- **Deep Learning Architecture**: Designing, training, and validating Convolutional Neural Networks (CNNs) while tracking validation loss/accuracy curves to actively mitigate overfitting.
+👁️ [Image Classification: Age Verification](./)
+> **Visión Artificial para la Verificación de Edad en Puntos de Pago**
 
-**Tech Stack**: Python | TensorFlow | Keras | OpenCV | Convolutional Neural Networks (CNN) | Google Colab.
+* **Situación:** Una cadena de supermercados buscaba automatizar la verificación de edad en cajas automáticas al vender bebidas alcohólicas para cumplir con normativas legales.
+* **Tarea:** Construir y evaluar un modelo de Computer Vision capaz de estimar la edad de los compradores a partir de fotografías tomadas en el punto de pago.
+* **Acción:**
+  * Estructuración y preprocesamiento de un dataset de imágenes rostrizadas y etiquetadas por edad.
+  * Entrenamiento y ajuste de hiperparámetros de un modelo de **Deep Learning** orientado a la estimación visual de edad.
+* **Resultado:** Modelo desplegado con un **Error Absoluto Medio (MAE) de 6 años**, logrando un nivel de precisión comparable al estándar de estimación humana y permitiendo automatizar las alertas de verificación en caja.
 
-Versión en Español:
-
-**Descripción**: > Desarrollo de una solución de visión artificial utilizando redes neuronales profundas para predecir rangos de edad a partir de datos no estructurados (imágenes). El proyecto tiene un fuerte enfoque de cumplimiento normativo y mitigación de riesgos legales, diseñado para automatizar la verificación de edad, prevenir la venta de bebidas alcohólicas a menores de edad y optimizar los procesos de auditoría en puntos de venta.
-
-**Fases de Desarrollo de IA**:
-
-- **Preprocesamiento**: Pipelines de aumento de datos (Data Augmentation) y normalización de imágenes con OpenCV.
-
-- **Deep Learning**: Diseño, entrenamiento y validación de arquitecturas de Redes Neuronales Convolucionales (CNNs), monitoreando curvas de pérdida para evitar el sobreajuste (overfitting).
-
-**Stack Técnico**: Python | TensorFlow | Keras | OpenCV | Redes Neuronales (CNN) | Google Colab.
+**🛠️ Tecnologías:** `Python` | `Computer Vision` | `Deep Learning` | `TensorFlow/Keras` | `Convolutional Neural Networks (CNN)`
