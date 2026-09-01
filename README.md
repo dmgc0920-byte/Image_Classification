@@ -24,4 +24,4 @@
 
 **🛠️ Tecnologías:** `Python` | `Computer Vision` | `Deep Learning` | `TensorFlow/Keras` | `Convolutional Neural Networks (CNN)`
 
-![alt text](Image4.png)
+![alt text](Imagen4.png)
