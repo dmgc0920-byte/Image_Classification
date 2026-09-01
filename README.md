@@ -1,4 +1,4 @@
-👁️ [Image Classification: Age Verification](./)
+👁️ [Image Classification: Age Verification]([./](https://github.com/dmgc0920-byte/Image_Classification/blob/main/Image_Classification.ipynb))
 > **Computer Vision System for Automated Age Verification at Checkout**
 
 * **Situation:** A supermarket chain aimed to automate age verification at self-checkout registers when purchasing restricted items (alcoholic beverages) to ensure legal compliance.
@@ -12,7 +12,7 @@
 
 ***Versión en Español:***
 
-👁️ [Image Classification: Age Verification](./)
+👁️ [Image Classification: Age Verification](https://github.com/dmgc0920-byte/Image_Classification/blob/main/Image_Classification.ipynb)
 > **Visión Artificial para la Verificación de Edad en Puntos de Pago**
 
 * **Situación:** Una cadena de supermercados buscaba automatizar la verificación de edad en cajas automáticas al vender bebidas alcohólicas para cumplir con normativas legales.
