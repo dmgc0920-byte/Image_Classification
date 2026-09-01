@@ -23,3 +23,5 @@
 * **Resultado:** Modelo desplegado con un **Error Absoluto Medio (MAE) de 6 años**, logrando un nivel de precisión comparable al estándar de estimación humana y permitiendo automatizar las alertas de verificación en caja.
 
 **🛠️ Tecnologías:** `Python` | `Computer Vision` | `Deep Learning` | `TensorFlow/Keras` | `Convolutional Neural Networks (CNN)`
+
+![alt text](Image4.png)
